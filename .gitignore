@@ -11,3 +11,7 @@ wheels/
 data
 *.zip
 .env
+*.parquet
+*.db
+*.xlsx
+*.json

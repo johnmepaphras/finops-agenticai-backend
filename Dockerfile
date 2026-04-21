@@ -32,4 +32,4 @@ EXPOSE 8300
     # CMD python -c "import urllib.request; urllib.request.urlopen('http://localhost:8200/health')"
 
 # Run the application
-CMD ["uv", "run", "uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8300"]
+CMD ["uv", "run", "uvicorn", "main:app", "--host", "0.0.0.0", "--port", "8300"]

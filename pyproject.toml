@@ -10,4 +10,5 @@ dependencies = [
     "langgraph==1.0.8",
     "langgraph-prebuilt==1.0.8",
     "python-dotenv>=1.2.2",
+    "uvicorn>=0.45.0",
 ]
